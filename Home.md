@@ -1,0 +1,9 @@
+# Welcome to the INTRODUTION EXPLORATION (CEER)
+## INTRODUTION### 
+FIRST PAGE 
+
+![image](https://github.com/BHARATHCHOWDRY/INTRODUTION/assets/146185602/f7e1b584-6dce-4c2a-8e67-e8afa3d23c32)
+|SL.NO.|NAME|BRANCH|PLACE|
+|-----|----|-----|------|
+|1.|BHARATHCHOWDRI|EC|MUDNOOR|
+|2.|SATISH|MC|MUDNOOR|
